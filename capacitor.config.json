@@ -1,0 +1,8 @@
+{
+  "appId": "com.dasyar.hoshmand",
+  "appName": "دستیار هوشمند",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
